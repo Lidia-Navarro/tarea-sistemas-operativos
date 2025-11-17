@@ -1,0 +1,57 @@
+# Crear carpeta i entrar-hi
+mkdir practica_AD_exercicis_vis
+cd practica_AD_exercicis_vis
+
+# Inicialitzar Git i afegir repositori remot
+git init
+git remote add origin https://github.com/USUARI/practica_AD_exercicis_vis.git
+
+# Crear fitxer Markdown visual
+cat > exercicis_AD_vis.md <<EOL
+# 🌟 Exercicis Active Directory
+
+---
+
+## 🔹 Exercici 1: Cert o Fals ✅❌
+
+Indiqueu si les afirmacions següents són **certes (✅)** o **falses (❌)**.
+
+| Núm | Pregunta | ✅ | ❌ |
+|-----|----------|---|---|
+| 1 | Amb l’Active Directory es poden administrar de manera eficient, centralitzada i segura els usuaris, els equips, els grups, les impressores, les aplicacions i altres directoris. | ✅ | ❌ |
+| 2 | Un lloc és un conjunt de normes que especifiquin què administren els recursos i els clients en una xarxa local. | ❌ | ✅ |
+| 3 | Un servei de directori permet que un usuari trobi qualsevol objecte amb només un dels seus atributs. | ✅ | ❌ |
+| 4 | La creació i la utilització d’un bosc permet crear una estructura lògica de dominis (amb un o més dominis). | ✅ | ❌ |
+
+> 💡 **Tip visual:** Els emojis ✅ i ❌ ajuden a reconèixer ràpidament les respostes correctes.
+
+---
+
+## 🔹 Exercici 2: Ordre d’aplicació de directives de grup 📋
+
+Completeu la frase amb l’ordre correcte de les directives de grup:
+
+| Núm | Directiva | Aplicació |
+|-----|----------|-----------|
+| 1 | Directives de grup | 🖥️ local |
+| 2 | Directives de grup | 🌐 de lloc |
+| 3 | Directives de grup | 🏢 de domini |
+| 4 | Directives de grup | 🗂️ d’unitats organitzatives |
+| 5 | Directives de grup | 📁 d’unitats organitzatives filles |
+
+> 🔹 **Nota important:** L’ordre indica **com s’apliquen les directives**, de la més general a la més específica.  
+
+---
+
+### ✨ Consells de format
+- Els emojis ajuden a destacar seccions i tipus de directives  
+- Les línies horitzontals `---` separen visualment els exercicis  
+- Es poden afegir més icones per fer-ho encara més atractiu (🔒 per seguretat, 📝 per notes, etc.)
+
+EOL
+
+# Afegir, commitejar i pujar
+git add exercicis_AD_vis.md
+git commit -m "Afegits Exercicis 1 i 2 amb decoració visual i emojis"
+git branch -M main
+git push -u origin main
