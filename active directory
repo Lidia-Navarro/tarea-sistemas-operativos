@@ -1,0 +1,32 @@
+# 🌲 Creació d'un bosc nou
+
+---
+
+## 🔹 Pas 1: Crear un nou bosc
+
+Aquesta pràctica consisteix a crear un bosc en un sistema **Windows Server 2019**.
+
+1. ➡️ **Inicio**: Cliqueu a Inicio  
+2. ➡️ **Administrador del servidor**: Obriu Administrador del servidor  
+3. ➡️ **Agregar rols i característiques**: Administrar > Agregar rols i característiques  
+4. ➡️ Avanceu fins a **Roles de servidor**  
+5. ➡️ Marqueu **Servicios de dominio d’Active Directory > Agregar característica > Instal·lar**  
+6. ➡️ Cliqueu **Promoure aquest servidor a controlador de domini**
+
+> 💡 **Tip:** Aquest pas prepara el domini per aplicar polítiques de grup.
+
+---
+
+## 🔹 Pas 2: Configuració de directrius de grup
+
+Objectiu: Aplicar directives generals als usuaris (p. ex., bloquejar reorganització de la barra de tasques).
+
+1. ➡️ Obrir **Administración de directivas de grupo** (Administrador del Servidor > Herramientas)  
+2. ➡️ Desplegar: **Bosque > Dominios > nom del domini > Objetos de directiva de grupo**  
+3. ➡️ Clic dret a **Default Domain Policy > Editar**  
+4. ➡️ Desplegar: **Configuración de usuario > Directivas > Plantillas administrativas**  
+5. ➡️ Triar directives a aplicar a tots els usuaris (p. ex., **Menú inicio y barra de tareas**)  
+
+> 🔒 **Nota de seguretat:** Recorda aplicar només polítiques que afectin a tots els usuaris si és necessari.
+
+---
